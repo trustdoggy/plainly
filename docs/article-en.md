@@ -1,7 +1,7 @@
 # Plainly: official letters, in plain words — on your device
 
 **Category:** Daily Life Enhancement · `#daily-life-enhancement`
-**Live app:** https://plainly-notice.amplify.app · **Code:** https://github.com/trustdoggy/plainly · **Demo video:** [DEMO_VIDEO_URL]
+**Live app:** https://plainly-notice.amplify.app · **Code:** https://github.com/trustdoggy/plainly · **Demo video:** https://youtu.be/-qKaaP5uB4A
 
 ## What I built
 
@@ -43,6 +43,6 @@ Total running cost at hackathon-judging traffic: **$0 per month**.
 
 - Live app: https://plainly-notice.amplify.app
 - Source code (MIT): https://github.com/trustdoggy/plainly
-- Demo video (under 3 minutes): [DEMO_VIDEO_URL]
+- Demo video (under 3 minutes): https://youtu.be/-qKaaP5uB4A
 
 *AWS Amplify Your Ideas — Daily Life Enhancement — #AWSAmplifyCompetition*

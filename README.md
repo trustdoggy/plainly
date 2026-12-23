@@ -4,7 +4,7 @@
 >
 > **Nothing you paste leaves your browser.** No backend, no database, no API keys — a static site on **AWS Amplify Gen 3 (Basic plan, $0/month)**.
 >
-> **Live app:** <https://plainly-notice.amplify.app> · **Code:** <https://github.com/trustdoggy/plainly>
+> **Live app:** <https://plainly-notice.amplify.app> · **Code:** <https://github.com/trustdoggy/plainly> · **Demo video:** <https://youtu.be/-qKaaP5uB4A>
 
 ![Plainly desktop screenshot](e2e/screenshots/01-ko-desktop.png)
 
