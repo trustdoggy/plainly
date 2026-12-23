@@ -9,8 +9,8 @@ Suggested YouTube description:
 Plainly — official letters, in plain words, on your device.
 Entry for AWS Amplify Your Ideas · Category: Daily Life Enhancement (#daily-life-enhancement)
 
-Live app: [LIVE_URL]
-Source (MIT): [GITHUB_URL]
+Live app: https://plainly-notice.amplify.app
+Source (MIT): https://github.com/trustdoggy/plainly
 
 Plainly extracts the deadline, amount, documents and to-dos from a notice (Korean or English), links every fact to the sentence it came from, and can explain it in plain words with a small AI model that runs inside the browser. Nothing you paste leaves your device. Hosted on AWS Amplify Gen 3 (Basic plan, $0/month).
 ```

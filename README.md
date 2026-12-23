@@ -3,6 +3,8 @@
 > Paste a notice. Get the deadline, the amount, the documents to bring and the to-dos — every fact linked to the sentence it came from. Optionally, a small language model running **inside the browser** rewrites it in plain Korean or English.
 >
 > **Nothing you paste leaves your browser.** No backend, no database, no API keys — a static site on **AWS Amplify Gen 3 (Basic plan, $0/month)**.
+>
+> **Live app:** <https://plainly-notice.amplify.app> · **Code:** <https://github.com/trustdoggy/plainly>
 
 ![Plainly desktop screenshot](e2e/screenshots/01-ko-desktop.png)
 
