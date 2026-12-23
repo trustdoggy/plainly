@@ -1,0 +1,19 @@
+// AWS Amplify Gen 3 configuration for Plainly.
+// Docs: https://docs.aws.amazon.com/amplify/latest/userguide/deploy-with-ai-agents.html
+//
+// Created for the "Amplify Your Ideas" hackathon. Before the first deploy run:
+//   aws amplifygen3 create --name plainly-notice
+//   aws amplifygen3 deploy
+//
+// `--ignore-scripts` keeps the install light: the optional Node-only runtime of
+// @huggingface/transformers (onnxruntime-node) is not used by the browser build
+// and its post-install step downloads a large native package we do not need.
+{
+  "name": "plainly-notice",
+  "deploy": {
+    "install": "npm ci --ignore-scripts",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html"
+}

@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.amplify/
+
+# local env / secrets
+.env
+.env.*
+.secrets/
+amplify.local.json
+
+# logs / editor
+*.log
+.DS_Store
+.vscode/
+.idea/

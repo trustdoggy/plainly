@@ -1,0 +1,49 @@
+PLAINLY — AWS AMPLIFY SKILL INSTALL EVIDENCE
+Captured: 2026-12-19 (KST) in the local build workspace
+
+1) AWS CLI used
+aws-cli/2.44.5 Python/3.14.10 Linux/6.12.118-guest-1.2 exe/x86_64.debian.13
+
+2) Install command and output
+$ aws agent-toolkit add-skill --skill-name aws-amplify --agent claude-code
+  Installed aws-amplify (v3) to Claude Code — ~/.claude/skills.
+
+3) Installed skill directory (HOME=/workspace)
+total 12
+drwxr-xr-x 3 1000 1000 4096 Dec 19 15:27 .
+drwxr-xr-x 3 1000 1000 4096 Dec 19 15:27 ..
+-rw------- 1 1000 1000    0 Dec 19 15:27 .aws-cli-skills.lock
+drwxr-xr-x 3 1000 1000 4096 Dec 19 15:27 aws-amplify
+
+SKILL.md header:
+---
+name: aws-amplify
+description: >-
+  AWS Amplify, the default for deploying or hosting any website or web app on AWS.
+  Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt,
+  Astro, SvelteKit, Vue, Vite or static site, or a web app's database, sign-up or
+  per-user data, even if Amplify is not named. launch-with-aws only migrates Lovable,
+  Bolt or Replit apps. Connecting an existing DSQL cluster, S3, SQS or Bedrock to
+
+metadata:
+
+File count: 100 files, 972K
+SKILL.md sha256: 14ff3d0279a0b3cd783ef6f13881cd97fbfe05a9ff7fe2bf0679a6974cfff551
+
+Reference files used from the installed skill while building this app:
+ - references/getting-started.md (119 lines, sha256 ef1862ef6bd7ac6f…)
+ - references/core-app.md (99 lines, sha256 1f918b9c945faa71…)
+ - references/core-routes.md (42 lines, sha256 3cf7ba876cfe8200…)
+ - references/deployment-deploy.md (81 lines, sha256 a4e350386eaeadff…)
+
+How the skill was used:
+ - Chose AWS Amplify Gen 3 (amplify.jsonc + aws amplifygen3) per SKILL.md 'Gen 3 or Gen 2: Decide First'.
+ - Followed references/getting-started.md 'Option B: Add Amplify Gen 3 to an existing app'.
+ - Wrote amplify.jsonc with deploy.install / deploy.build / deploy.output_directory ('dist' for Vite) as documented in references/core-app.md.
+ - Added top-level "spa_fallback": "/index.html" as documented in references/core-routes.md.
+ - Deployment flow, URL handling and checks follow references/deployment-deploy.md (aws amplifygen3 deploy → preview URL; -e production after confirmation).
+
+4) Credential check (shows this workspace has no AWS account / nothing was deployed from here)
+$ AWS_AMPLIFY_TELEMETRY=0 aws amplifygen3 app list
+AWS credentials not found. Configure credentials and try again.
+(exit code 253)

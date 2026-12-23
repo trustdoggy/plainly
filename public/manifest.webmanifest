@@ -1,0 +1,10 @@
+{
+  "name": "Plainly — Notice decoder",
+  "short_name": "Plainly",
+  "description": "Official letters, in plain words — on your device.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe3",
+  "theme_color": "#1f3a5f",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
